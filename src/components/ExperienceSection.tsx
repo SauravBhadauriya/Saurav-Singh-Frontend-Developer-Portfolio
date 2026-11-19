@@ -4,35 +4,24 @@ import { motion } from "framer-motion";
 
 export const experiences = [
   {
-    role: "Web Developer & Manager",
-    company: "Cultre Boat",
+    role: "Web & Mobile Developer",
+    company: "Appziaa Softlabs Pvt. Ltd.",
     location: "Delhi, India",
-    period: "Apr 2026 – Present",
-    website: { label: "cultreboat.in", href: "https://www.cultreboat.in/" },
-    note: null,
+    period: "Oct 2023 – Present",
+    website: { label: "rewardsplus.in", href: "https://rewardsplus.in/" },
+    note: "Frontend Developer (Oct – Dec 2023), Web Developer (Jan 2024 – Mar 2026), now Web & Mobile Developer.",
     highlights: [
       "Lead frontend development and day-to-day technical coordination across multiple concurrent client engagements spanning Shopify storefronts, a React Native mobile app, and web deployments.",
       "Manage and maintain multiple live Shopify stores concurrently, handling ongoing feature requests, bug fixes, and performance improvements across clients.",
       "Delivered end-to-end Shopify storefront builds, product-page redesigns, and SEO/schema markup improvements for multiple fashion and D2C brand clients.",
       "Contributed to a React Native/Expo mobile app built in a Yarn/Turbo monorepo, resolving API integration and build/dependency issues, implementing KYC step-navigation logic, and configuring EAS builds.",
       "Managed a client website's deployment pipeline on Vercel, diagnosing and resolving Git/GitHub authentication issues blocking auto-deployments.",
-    ],
-    tags: ["Shopify", "Liquid", "React Native", "Expo", "Turborepo", "EAS Build", "Vercel"],
-  },
-  {
-    role: "Web Developer",
-    company: "Appziaa Softlabs Pvt. Ltd.",
-    location: "Delhi, India",
-    period: "Oct 2023 – Mar 2026",
-    website: { label: "rewardsplus.in", href: "https://rewardsplus.in/" },
-    note: "Frontend Developer (Oct – Dec 2023), promoted to Web Developer (Jan 2024 – Mar 2026).",
-    highlights: [
       "Built 12+ reusable, responsive UI components using React, Next.js, and TypeScript, improving load time by 30% and team productivity by 40%.",
       "Optimized Redux state management, boosting performance by 25% and reducing bundle size by 15%.",
       "Resolved 20+ UI issues using Git and browser DevTools, maintaining 99% feature stability.",
       "Contributed to code reviews across 15+ pull requests, helping improve overall code quality.",
     ],
-    tags: ["React", "Next.js", "TypeScript", "Redux"],
+    tags: ["React", "Next.js", "TypeScript", "Redux", "Shopify", "Liquid", "React Native", "Expo", "Vercel"],
   },
 ];
 

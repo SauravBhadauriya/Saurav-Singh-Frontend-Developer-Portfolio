@@ -13,7 +13,7 @@ export default function HeroSection() {
           Singh
         </>
       }
-      subtitle="Frontend Software Engineer & Shopify/Web Expert"
+      subtitle="Frontend Software Engineer & Shopify, Web and Mobile Expert"
       description="I'm a frontend developer with 3+ years of experience building web applications with React, Next.js, and TypeScript. I also build Shopify storefronts and React Native mobile apps."
       actions={
         <>
@@ -27,8 +27,8 @@ export default function HeroSection() {
       }
       aside={{
         label: "Currently",
-        title: "Web Developer & Manager",
-        detail: "Cultre Boat",
+        title: "Web & Mobile Developer",
+        detail: "Appziaa Softlabs",
         location: "New Delhi, India",
       }}
     />

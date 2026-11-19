@@ -8,11 +8,11 @@ import Footer from "@/components/Footer";
 import { CardBody, cardClass, connectCards } from "@/components/ConnectGrid";
 import { projects } from "@/components/ProjectsSection";
 import { skillCategories } from "@/components/SkillsSection";
-import { experiences } from "@/components/ExperienceSection";
+import ExperienceSection from "@/components/ExperienceSection";
 
 const aboutHighlights = [
   { title: "3+ years", body: "Building production frontends for web apps, Shopify stores and mobile apps." },
-  { title: "Current role", body: "Web Developer & Manager at Cultre Boat, leading frontend and technical coordination." },
+  { title: "Current role", body: "Web & Mobile Developer at Appziaa Softlabs, leading frontend and technical coordination." },
   { title: "Core stack", body: "React, Next.js, TypeScript, Tailwind CSS, Shopify (Liquid) and React Native." },
 ];
 
@@ -24,7 +24,6 @@ const homeStats = [
 ];
 
 const skillPreview = skillCategories.slice(0, 4);
-const experiencePreview = experiences.slice(0, 2);
 
 const previewConnect = ["LinkedIn", "GitHub", "Email"].map((label) => connectCards.find((card) => card.label === label)!);
 
@@ -62,7 +61,7 @@ const Index = () => {
     <>
       <Seo
         title="Home"
-        description="Saurav Singh is a frontend developer with 3+ years of experience building web applications with React, Next.js, TypeScript, Shopify, and React Native."
+        description="Saurav Singh is a web & mobile developer with 3+ years of experience building web applications with React, Next.js, TypeScript, Shopify, and React Native."
         path="/"
       />
       <Navbar />
@@ -128,8 +127,8 @@ const Index = () => {
         <section className={sectionShell}>
           <div className="container mx-auto max-w-5xl">
             <SectionHeader
-              title="Frontend-focused developer"
-              description="Frontend Software Developer with 3+ years of experience building modern web applications, Shopify storefronts and mobile apps."
+              title="Web & Mobile developer"
+              description="Web & Mobile Developer with 3+ years of experience building modern web applications, Shopify storefronts and mobile apps."
               to="/about"
             />
             <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] md:grid-cols-3">
@@ -173,37 +172,8 @@ const Index = () => {
           </div>
         </section>
 
-        {/* ---------- Experience preview ---------- */}
-        <section className={sectionShell}>
-          <div className="container mx-auto max-w-5xl">
-            <SectionHeader
-              title="Where I've worked"
-              description="3+ years building web applications, Shopify storefronts and mobile apps."
-              to="/about"
-            />
-            <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] md:grid-cols-2">
-              {experiencePreview.map((exp, index) => (
-                <motion.div key={exp.company} className="flex h-full flex-col rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-[var(--space-4)] md:p-[var(--space-5)]" {...reveal(index)}>
-                  <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-                    <div>
-                      <h3 className="text-xl font-semibold tracking-tight text-white">{exp.role}</h3>
-                      <p className="mt-1 text-sm text-zinc-300">
-                        {exp.company}
-                      </p>
-                      <p className="text-sm text-zinc-500">{exp.location}</p>
-                    </div>
-                    <span className="w-fit whitespace-nowrap rounded-full border border-cyan-400/40 px-3 py-1 text-xs text-cyan-400">{exp.period}</span>
-                  </div>
-                  <ul className="mt-5 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-400">
-                    {exp.highlights.slice(0, 2).map((item, i) => (
-                      <li key={i}>{item}</li>
-                    ))}
-                  </ul>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* ---------- Experience (full) ---------- */}
+        <ExperienceSection />
 
         {/* ---------- Connect preview ---------- */}
         <section className={sectionShell}>

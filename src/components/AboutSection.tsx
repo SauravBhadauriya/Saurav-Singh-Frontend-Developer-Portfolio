@@ -16,7 +16,7 @@ export default function AboutSection() {
           <RevealOnScroll>
             <h2 className="section-heading mx-auto">About Me</h2>
             <p className="text-zinc-400 max-w-2xl mx-auto">
-              Frontend-focused Software Developer with 3+ years of experience building modern web
+              Web & Mobile Developer with 3+ years of experience building modern web
               applications, Shopify storefronts, and mobile apps.
             </p>
           </RevealOnScroll>
@@ -42,7 +42,7 @@ export default function AboutSection() {
                   transition={{ delay: 0.6, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  I currently lead web development and technical coordination at Cultre Boat, working across
+                  I currently lead web development and technical coordination at Appziaa Softlabs, working across
                   client Shopify stores, a cross-platform mobile app, and web deployments.
                 </motion.p>
                 <motion.p

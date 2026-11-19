@@ -35,7 +35,7 @@ export default function About() {
     <div className="bg-zinc-950 text-white">
       <Seo
         title="About"
-        description="Background, experience, and skills of Saurav Singh, a frontend developer with 3+ years of experience."
+        description="Background, experience, and skills of Saurav Singh, a web & mobile developer with 3+ years of experience."
         path="/about"
       />
       <Navbar />
@@ -43,7 +43,7 @@ export default function About() {
         title="About Me"
         subtitle="Every project has a story"
         description="Frontend software engineer and web developer with 3+ years building modern web apps, Shopify storefronts and React Native mobile apps."
-        aside={{ label: "Currently", title: "Web Developer & Manager", detail: "Cultre Boat", location: "New Delhi, India" }}
+        aside={{ label: "Currently", title: "Web & Mobile Developer", detail: "Appziaa Softlabs", location: "New Delhi, India" }}
         actions={
           <>
             <HoverButton href={WHATSAPP_URL} external icon={ArrowRight}>
@@ -74,9 +74,9 @@ export default function About() {
       <section className="px-4 pb-24 md:pb-32">
         <div className="container mx-auto max-w-5xl">
           <motion.div {...reveal} className="mb-[var(--space-6)] max-w-2xl">
-            <h2 className={sectionTitle}>Frontend-focused developer</h2>
+            <h2 className={sectionTitle}>Web & Mobile developer</h2>
             <p className="mt-4 text-zinc-400">
-              Frontend-focused Software Developer with 3+ years of experience building modern web applications,
+              Web & Mobile Developer with 3+ years of experience building modern web applications,
               Shopify storefronts, and mobile apps.
             </p>
           </motion.div>
@@ -92,7 +92,7 @@ export default function About() {
                 React Native/Expo mobile apps.
               </p>
               <p>
-                I currently lead web development and technical coordination at Cultre Boat, working across client
+                I currently lead web development and technical coordination at Appziaa Softlabs, working across client
                 Shopify stores, a cross-platform mobile app, and web deployments.
               </p>
               <p>
@@ -262,8 +262,8 @@ export default function About() {
             className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-8 md:grid-cols-2 md:p-12"
           >
             <div>
-              <p className="mt-3 text-2xl font-semibold tracking-tight text-white">Web Developer &amp; Manager</p>
-              <p className="mt-1 text-zinc-400">Cultre Boat · New Delhi, India</p>
+              <p className="mt-3 text-2xl font-semibold tracking-tight text-white">Web &amp; Mobile Developer</p>
+              <p className="mt-1 text-zinc-400">Appziaa Softlabs · New Delhi, India</p>
             </div>
             <div className="flex flex-wrap items-start gap-2 md:justify-end">
               {["Constant learner", "Tech enthusiast", "Continuous builder"].map((trait) => (
