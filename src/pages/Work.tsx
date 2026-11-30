@@ -89,20 +89,20 @@ function FeaturedProject({ project, index }: { project: Project; index: number }
 }
 
 export default function Work() {
-  const [first, second, third] = projects;
+  const [first, second, ...rest] = projects;
   return (
     <div className="bg-zinc-950 text-white">
       <Seo
         title="Projects"
-        description="Frontend projects by Saurav Singh, built with React, Next.js, TypeScript, and Shopify."
+        description="Projects by Saurav Singh: the Gully Fame Android & iOS app and Next.js website, 14+ Shopify storefronts, and more, built with React Native, Next.js, TypeScript, and Shopify."
         path="/work"
       />
       <Navbar />
       <HeroBanner
         title="Selected Work"
         subtitle="Passionate about clean code & scale"
-        description="Shopify storefronts, a React Native app and web platforms I have built and contributed to."
-        aside={{ label: "Experience", title: "14+ Shopify stores", detail: "Shopify, React & React Native", location: "New Delhi, India" }}
+        description="Android & iOS apps, Next.js websites and 14+ Shopify storefronts I have built and contributed to."
+        aside={{ label: "Latest", title: "Gully Fame App & Website", detail: "React Native, Expo & Next.js 16", location: "Bareilly, India" }}
         actions={
           <>
             <HoverButton href={WHATSAPP_URL} external icon={ArrowRight}>
@@ -124,28 +124,29 @@ export default function Work() {
 
           {/* Multi-column grid */}
           <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] md:grid-cols-2 lg:grid-cols-3">
-            {third && (
+            {rest.map((project, index) => (
               <motion.a
-                href={third.links[0]?.href}
-                target={third.links[0] ? "_blank" : undefined}
-                rel={third.links[0] ? "noopener noreferrer" : undefined}
+                key={project.title}
+                href={project.links[0]?.href}
+                target={project.links[0] ? "_blank" : undefined}
+                rel={project.links[0] ? "noopener noreferrer" : undefined}
                 className="group block rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-5 transition-colors duration-500 hover:border-zinc-600"
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.6 }}
+                transition={{ duration: 0.6, delay: 0.05 * index }}
               >
                 <Thumbnail
-                  Icon={third.icon}
-                  image={third.image}
-                  alt={`${third.title} screenshot`}
-                  contain={third.imageFit === "contain"}
+                  Icon={project.icon}
+                  image={project.image}
+                  alt={`${project.title} screenshot`}
+                  contain={project.imageFit === "contain"}
                 />
-                <p className="mt-5 text-sm text-zinc-400">{third.period}</p>
-                <h3 className="mt-1 text-xl font-semibold tracking-tight text-white">{third.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-zinc-400">{third.description}</p>
+                {project.period && <p className="mt-5 text-sm text-zinc-400">{project.period}</p>}
+                <h3 className="mt-1 text-xl font-semibold tracking-tight text-white">{project.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-400">{project.description}</p>
               </motion.a>
-            )}
+            ))}
 
             {storefronts.map((store, index) => (
               <motion.a

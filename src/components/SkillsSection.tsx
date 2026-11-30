@@ -6,32 +6,40 @@ export const skillCategories = [
     skills: ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3"]
   },
   {
-    title: "Frameworks",
-    skills: ["React.js", "Next.js 15", "React Native", "Expo", "React Query", "React Hook Form", "React Router"]
+    title: "Web Frameworks & Libraries",
+    skills: ["React.js", "Next.js (15, 16)", "Server-Side Rendering", "React Router", "React Query", "React Hook Form"]
   },
   {
-    title: "E-Commerce",
-    skills: ["Shopify", "Liquid", "Theme Customization (Impulse, Minimog)", "Structured Data / Schema Markup", "SEO"]
+    title: "Mobile (Android & iOS)",
+    skills: ["React Native", "Expo (SDK 57)", "Expo Router", "Expo Camera", "Vision Camera", "Expo Image Picker", "Expo Media Library", "Expo Location", "Expo Notifications", "EAS Build"]
   },
   {
-    title: "Styling Libraries",
+    title: "State Management & APIs",
+    skills: ["Redux", "React Context API", "REST APIs", "Axios", "Fetch API", "Socket.IO (real-time)", "JWT Auth with Refresh Tokens"]
+  },
+  {
+    title: "Backend & Cloud (integration)",
+    skills: ["Node.js", "Express", "MongoDB (Mongoose)", "Redis", "Amazon S3 (presigned uploads)", "AWS EC2", "Firebase Cloud Messaging", "Google Sign-In", "Twilio (SMS OTP)", "Nodemailer", "OpenAI Whisper", "Sharp"]
+  },
+  {
+    title: "E-Commerce & Payments",
+    skills: ["Shopify", "Liquid", "Shopify Theme Customization (Impulse, Minimog)", "Razorpay (checkout & webhooks)"]
+  },
+  {
+    title: "SEO",
+    skills: ["Structured Data / Schema Markup", "Sitemaps", "RSS Feeds", "Technical SEO"]
+  },
+  {
+    title: "Styling & UI",
     skills: ["Tailwind CSS", "shadcn/ui", "Bootstrap", "Responsive Design", "Flexbox", "CSS Grid", "Media Queries"]
   },
   {
-    title: "State Management & API",
-    skills: ["Redux", "React Context API", "REST APIs", "Axios", "Fetch API"]
+    title: "Build, Monorepo & Performance",
+    skills: ["Turborepo", "Yarn Workspaces", "Code Splitting", "Lazy Loading", "Performance Optimization"]
   },
   {
-    title: "Routing & Responsive Design",
-    skills: ["React Router", "Next.js File-based Routing", "Media Queries", "Flexbox", "CSS Grid"]
-  },
-  {
-    title: "Monorepo & Build Tools",
-    skills: ["Turborepo", "Yarn Workspaces", "EAS Build", "Code Splitting", "Lazy Loading", "Performance Optimization"]
-  },
-  {
-    title: "Version Control & Deployment",
-    skills: ["Git", "GitHub", "Sourcetree", "Vercel", "npm", "Yarn", "Chrome DevTools"]
+    title: "DevOps & Tools",
+    skills: ["Git", "GitHub", "GitHub Actions", "Sourcetree", "Vercel", "nginx", "pm2", "Sentry", "Google Play Console", "npm", "Yarn", "Chrome DevTools"]
   },
 ];
 
@@ -51,8 +59,8 @@ export default function SkillsSection() {
           <RevealOnScroll>
             <h2 className="section-heading mx-auto">Skills &amp; Expertise</h2>
             <p className="text-zinc-400 max-w-2xl mx-auto">
-              Specialized in modern frontend technologies and frameworks to create
-              exceptional user experiences.
+              Web, mobile, and e-commerce technologies I use to ship fast, reliable,
+              and maintainable products.
             </p>
           </RevealOnScroll>
         </div>

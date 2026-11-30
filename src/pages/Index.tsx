@@ -8,16 +8,16 @@ import Footer from "@/components/Footer";
 import { CardBody, cardClass, connectCards } from "@/components/ConnectGrid";
 import { projects } from "@/components/ProjectsSection";
 import { skillCategories } from "@/components/SkillsSection";
-import ExperienceSection from "@/components/ExperienceSection";
+import { ExperienceCard, experiences } from "@/components/ExperienceSection";
 
 const aboutHighlights = [
-  { title: "3+ years", body: "Building production frontends for web apps, Shopify stores and mobile apps." },
-  { title: "Current role", body: "Web & Mobile Developer at Appziaa Softlabs, leading frontend and technical coordination." },
-  { title: "Core stack", body: "React, Next.js, TypeScript, Tailwind CSS, Shopify (Liquid) and React Native." },
+  { title: "3+ years", body: "Building web and mobile products, from Shopify storefronts to cross-platform React Native apps." },
+  { title: "Current role", body: "Frontend Engineer at Gully Fame India, building its Android & iOS apps, Next.js 16 website and admin panel." },
+  { title: "Core stack", body: "React, Next.js, TypeScript, React Native, Expo, Redux, Tailwind CSS and Shopify (Liquid)." },
 ];
 
 const homeStats = [
-  { value: "3+", label: "years building production frontends" },
+  { value: "3+", label: "years building web and mobile products" },
   { value: "14+", label: "Shopify stores built and customised" },
   { value: "30%", label: "faster load time on a React/Next.js app" },
   { value: "12+", label: "reusable, responsive UI components" },
@@ -61,7 +61,7 @@ const Index = () => {
     <>
       <Seo
         title="Home"
-        description="Saurav Singh is a web & mobile developer with 3+ years of experience building web applications with React, Next.js, TypeScript, Shopify, and React Native."
+        description="Saurav Singh is a frontend software engineer with 3+ years of experience building web and mobile products with React, Next.js, React Native/Expo, TypeScript, and Shopify."
         path="/"
       />
       <Navbar />
@@ -85,7 +85,7 @@ const Index = () => {
           <div className="container mx-auto max-w-5xl">
             <SectionHeader
               title="Selected work"
-              description="Shopify storefronts, web platforms and mobile apps I have built and contributed to."
+              description="Android & iOS apps, Next.js websites and Shopify storefronts I have built and contributed to."
               to="/work"
             />
             <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] md:grid-cols-3">
@@ -127,8 +127,8 @@ const Index = () => {
         <section className={sectionShell}>
           <div className="container mx-auto max-w-5xl">
             <SectionHeader
-              title="Web & Mobile developer"
-              description="Web & Mobile Developer with 3+ years of experience building modern web applications, Shopify storefronts and mobile apps."
+              title="Frontend Software Engineer"
+              description="3+ years building web and mobile products with React, Next.js, React Native/Expo and TypeScript, focused on performance, SEO and clean code."
               to="/about"
             />
             <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] md:grid-cols-3">
@@ -147,7 +147,7 @@ const Index = () => {
           <div className="container mx-auto max-w-5xl">
             <SectionHeader
               title="Skills & expertise"
-              description="Frontend, e-commerce and mobile technologies used across my projects."
+              description="Web, mobile, backend-integration and e-commerce technologies used across my projects."
               to="/about"
             />
             <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] md:grid-cols-2">
@@ -172,8 +172,21 @@ const Index = () => {
           </div>
         </section>
 
-        {/* ---------- Experience (full) ---------- */}
-        <ExperienceSection />
+        {/* ---------- Experience preview ---------- */}
+        <section className={sectionShell}>
+          <div className="container mx-auto max-w-5xl">
+            <SectionHeader
+              title="Experience"
+              description="3+ years building web and mobile products with React, Next.js, React Native/Expo and Shopify."
+              to="/about"
+            />
+            <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] md:grid-cols-2">
+              {experiences.map((exp, index) => (
+                <ExperienceCard key={exp.company} exp={exp} index={index} />
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* ---------- Connect preview ---------- */}
         <section className={sectionShell}>

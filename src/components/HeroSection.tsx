@@ -13,8 +13,8 @@ export default function HeroSection() {
           Singh
         </>
       }
-      subtitle="Frontend Software Engineer & Shopify, Web and Mobile Expert"
-      description="I'm a frontend developer with 3+ years of experience building web applications with React, Next.js, and TypeScript. I also build Shopify storefronts and React Native mobile apps."
+      subtitle="Frontend Software Engineer | React, Next.js, TypeScript | React Native, Expo & Shopify"
+      description="I'm a frontend software engineer with 3+ years of experience building web and mobile products with React, Next.js, React Native/Expo, and TypeScript. Currently building the Gully Fame Android & iOS apps, website, and admin panel."
       actions={
         <>
           <HoverButton href="/work" icon={ArrowRight}>
@@ -27,9 +27,9 @@ export default function HeroSection() {
       }
       aside={{
         label: "Currently",
-        title: "Web & Mobile Developer",
-        detail: "Appziaa Softlabs",
-        location: "New Delhi, India",
+        title: "Frontend Engineer",
+        detail: "Gully Fame India · Remote",
+        location: "Bareilly, India",
       }}
     />
   );

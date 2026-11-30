@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet-async";
 const SITE_URL = "https://sauravcodes.vercel.app";
 const SITE_NAME = "Saurav Singh";
 const DEFAULT_DESCRIPTION =
-  "Saurav Singh is a Web & Mobile Developer with 3+ years of experience building web apps with React, Next.js, TypeScript, Shopify, and React Native.";
+  "Saurav Singh is a Frontend Software Engineer with 3+ years of experience building web and mobile products with React, Next.js, React Native/Expo, TypeScript, and Shopify.";
 
 interface SeoProps {
   /** Page name, shown before "| Saurav Singh" in the browser title */
@@ -18,7 +18,7 @@ interface SeoProps {
 
 /** Sets the title, description, canonical and social tags for one page. */
 export default function Seo({ title, description = DEFAULT_DESCRIPTION, path, image = "/logo.png" }: SeoProps) {
-  const fullTitle = title === "Home" ? `${SITE_NAME} - Web & Mobile Developer` : `${title} | ${SITE_NAME}`;
+  const fullTitle = title === "Home" ? `${SITE_NAME} - Frontend Software Engineer` : `${title} | ${SITE_NAME}`;
   const url = `${SITE_URL}${path}`;
   const imageUrl = image.startsWith("http") ? image : `${SITE_URL}${image}`;
 

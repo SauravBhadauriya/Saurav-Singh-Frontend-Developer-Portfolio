@@ -13,7 +13,7 @@ import { GraduationCap } from "lucide-react";
 import { HoverButton } from "@/components/ui/animated-link";
 
 const stats = [
-  { value: "3+", label: "years building production frontends" },
+  { value: "3+", label: "years building web and mobile products" },
   { value: "14+", label: "Shopify stores built and customised" },
   { value: "30%", label: "faster load time on a React/Next.js app" },
   { value: "12+", label: "reusable, responsive UI components" },
@@ -35,15 +35,15 @@ export default function About() {
     <div className="bg-zinc-950 text-white">
       <Seo
         title="About"
-        description="Background, experience, and skills of Saurav Singh, a web & mobile developer with 3+ years of experience."
+        description="Background, experience, and skills of Saurav Singh, a frontend software engineer with 3+ years of experience in React, Next.js, React Native/Expo, TypeScript, and Shopify."
         path="/about"
       />
       <Navbar />
       <HeroBanner
         title="About Me"
         subtitle="Every project has a story"
-        description="Frontend software engineer and web developer with 3+ years building modern web apps, Shopify storefronts and React Native mobile apps."
-        aside={{ label: "Currently", title: "Web & Mobile Developer", detail: "Appziaa Softlabs", location: "New Delhi, India" }}
+        description="Frontend software engineer with 3+ years building web and mobile products with React, Next.js, React Native/Expo, TypeScript and Shopify."
+        aside={{ label: "Currently", title: "Frontend Engineer", detail: "Gully Fame India · Remote", location: "Bareilly, India" }}
         actions={
           <>
             <HoverButton href={WHATSAPP_URL} external icon={ArrowRight}>
@@ -74,10 +74,9 @@ export default function About() {
       <section className="px-4 pb-24 md:pb-32">
         <div className="container mx-auto max-w-5xl">
           <motion.div {...reveal} className="mb-[var(--space-6)] max-w-2xl">
-            <h2 className={sectionTitle}>Web & Mobile developer</h2>
+            <h2 className={sectionTitle}>Frontend Software Engineer</h2>
             <p className="mt-4 text-zinc-400">
-              Web & Mobile Developer with 3+ years of experience building modern web applications,
-              Shopify storefronts, and mobile apps.
+              Focused on performance, SEO, and clean, maintainable code across web and mobile.
             </p>
           </motion.div>
 
@@ -87,13 +86,14 @@ export default function About() {
               className="space-y-5 rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-[var(--space-4)] md:p-[var(--space-5)] text-base leading-relaxed text-zinc-300 lg:col-span-7 lg:p-10 lg:text-lg"
             >
               <p>
-                I am a frontend-focused software developer with 3+ years of experience building modern web
-                applications with React, Next.js, and TypeScript, alongside Shopify storefront development and
-                React Native/Expo mobile apps.
+                I am a frontend-focused software engineer with 3+ years of experience building web and mobile
+                products with React, Next.js, React Native/Expo, and TypeScript.
               </p>
               <p>
-                I currently lead web development and technical coordination at Appziaa Softlabs, working across client
-                Shopify stores, a cross-platform mobile app, and web deployments.
+                I'm currently a Frontend Engineer at Gully Fame India, building its weekly talent-battle Android and
+                iOS apps, Next.js 16 website, and admin panel, including a full-screen video feed, an in-app video
+                editor, real-time chat, live leaderboards, and KYC, wallet, and withdrawal flows. Previously I led web
+                and mobile development at Appziaa Softlabs, delivering 14+ Shopify storefronts for fashion and D2C brands.
               </p>
               <p>
                 I&apos;m a strong problem-solver and team player with a track record of shipping reliable,
@@ -127,7 +127,7 @@ export default function About() {
           <motion.div {...reveal} className="mb-[var(--space-6)]">
             <h2 className={sectionTitle}>Skills &amp; Expertise</h2>
             <p className="mt-4 max-w-2xl text-zinc-400">
-              Specialized in modern frontend technologies and frameworks to create exceptional user experiences.
+              Web, mobile, and e-commerce technologies I use to ship fast, reliable, and maintainable products.
             </p>
           </motion.div>
 
@@ -169,7 +169,7 @@ export default function About() {
         <div className="container mx-auto max-w-4xl">
           <motion.div {...reveal} className="mb-[var(--space-6)]">
             <h2 className={sectionTitle}>Experience</h2>
-            <p className="mt-4 text-zinc-400">3+ years building web applications, Shopify storefronts, and mobile apps.</p>
+            <p className="mt-4 text-zinc-400">3+ years building web and mobile products with React, Next.js, React Native/Expo, and Shopify.</p>
           </motion.div>
 
           <div className="space-y-6">
@@ -183,7 +183,7 @@ export default function About() {
                   <div>
                     <h3 className="text-2xl font-semibold tracking-tight text-white">{exp.role}</h3>
                     <p className="mt-1 text-zinc-300">
-                      {exp.company} <span className="text-zinc-500">· {exp.location}</span>
+                      {exp.company} <span className="text-zinc-500">· {exp.location} · {exp.workMode}</span>
                     </p>
                   </div>
                   <div className="flex flex-col gap-2 md:items-end">
@@ -262,8 +262,8 @@ export default function About() {
             className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-8 md:grid-cols-2 md:p-12"
           >
             <div>
-              <p className="mt-3 text-2xl font-semibold tracking-tight text-white">Web &amp; Mobile Developer</p>
-              <p className="mt-1 text-zinc-400">Appziaa Softlabs · New Delhi, India</p>
+              <p className="mt-3 text-2xl font-semibold tracking-tight text-white">Frontend Engineer</p>
+              <p className="mt-1 text-zinc-400">Gully Fame India · Remote</p>
             </div>
             <div className="flex flex-wrap items-start gap-2 md:justify-end">
               {["Constant learner", "Tech enthusiast", "Continuous builder"].map((trait) => (

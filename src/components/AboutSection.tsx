@@ -1,11 +1,12 @@
-import { MapPin, Calendar, Code } from "lucide-react";
+import { MapPin, Calendar, Code, Briefcase } from "lucide-react";
 import { RevealOnScroll, SlideInFromLeft, SlideInFromRight } from "./RevealAnimation";
 import { motion } from "framer-motion";
 
 export const details = [
-  { icon: MapPin, label: "Location", value: "New Delhi, Delhi - 110016" },
+  { icon: MapPin, label: "Location", value: "Bareilly, Uttar Pradesh - 243503" },
   { icon: Calendar, label: "Experience", value: "3+ Years" },
-  { icon: Code, label: "Main Tech Stack", value: "React.js, Next.js, TypeScript, Shopify, React Native" },
+  { icon: Briefcase, label: "Current Role", value: "Frontend Engineer, Gully Fame India" },
+  { icon: Code, label: "Main Tech Stack", value: "React.js, Next.js, TypeScript, React Native, Expo, Shopify" },
 ];
 
 export default function AboutSection() {
@@ -16,8 +17,8 @@ export default function AboutSection() {
           <RevealOnScroll>
             <h2 className="section-heading mx-auto">About Me</h2>
             <p className="text-zinc-400 max-w-2xl mx-auto">
-              Web & Mobile Developer with 3+ years of experience building modern web
-              applications, Shopify storefronts, and mobile apps.
+              Frontend Software Engineer with 3+ years of experience building web and mobile
+              products with React, Next.js, React Native/Expo, and TypeScript.
             </p>
           </RevealOnScroll>
         </div>
@@ -32,9 +33,8 @@ export default function AboutSection() {
                   transition={{ delay: 0.4, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  I am a frontend-focused software developer with 3+ years of experience building modern web
-                  applications with React, Next.js, and TypeScript, alongside Shopify storefront development
-                  and React Native/Expo mobile apps.
+                  I am a frontend-focused software engineer with 3+ years of experience building web and mobile
+                products with React, Next.js, React Native/Expo, and TypeScript.
                 </motion.p>
                 <motion.p
                   initial={{ opacity: 0 }}
@@ -42,8 +42,10 @@ export default function AboutSection() {
                   transition={{ delay: 0.6, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  I currently lead web development and technical coordination at Appziaa Softlabs, working across
-                  client Shopify stores, a cross-platform mobile app, and web deployments.
+                  I'm currently a Frontend Engineer at Gully Fame India, building its weekly talent-battle Android and
+                iOS apps, Next.js 16 website, and admin panel, including a full-screen video feed, an in-app video
+                editor, real-time chat, live leaderboards, and KYC, wallet, and withdrawal flows. Previously I led web
+                and mobile development at Appziaa Softlabs, delivering 14+ Shopify storefronts for fashion and D2C brands.
                 </motion.p>
                 <motion.p
                   initial={{ opacity: 0 }}

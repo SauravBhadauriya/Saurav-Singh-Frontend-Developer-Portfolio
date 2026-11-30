@@ -23,6 +23,34 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Gully Fame Mobile App",
+    period: "Android & iOS",
+    icon: Smartphone,
+    description:
+      "Cross-platform talent-battle app where creators upload short clips to weekly competitions in music, dance, comedy, food, and fashion & beauty, fans vote, and points update live leaderboards.",
+    contributions: [
+      "Cross-platform talent-battle app where creators upload short clips to weekly competitions in music, dance, comedy, food, and fashion & beauty, fans vote, and points update live leaderboards",
+      "Features a full-screen vertical video feed, an in-app camera and video editor with drafts and AI-content labelling, real-time chat, push notifications, and coin tipping",
+      "Includes KYC identity verification, wallet and UPI/bank withdrawals, referrals, and Report, Block, and Delete Account tools for user-generated content safety",
+    ],
+    technologies: ["React Native", "Expo", "TypeScript", "Redux", "Socket.IO"],
+    links: [{ label: "gullyfame.com", href: "https://gullyfame.com/" }],
+  },
+  {
+    title: "Gully Fame Website",
+    period: "Next.js 16",
+    icon: Globe,
+    description:
+      "Public, server-rendered website introducing the platform, how battles and voting work, categories, prizes, and app download links.",
+    contributions: [
+      "Public, server-rendered website introducing the platform, how battles and voting work, categories, prizes, and app download links",
+      "Implemented structured data, an XML sitemap, and an RSS feed for search visibility, with no ads or analytics trackers",
+      "Built About Us, FAQs, Contact, Community Guidelines, Privacy Policy, Terms of Service, and account-deletion pages",
+    ],
+    technologies: ["Next.js 16", "TypeScript", "Server-Side Rendering", "SEO"],
+    links: [{ label: "Live Site", href: "https://gullyfame.com/" }],
+  },
+  {
     title: "E-Commerce Storefronts",
     period: "14+ Shopify Stores",
     icon: ShoppingBag,
@@ -45,7 +73,7 @@ export const projects: Project[] = [
     icon: Globe,
     image: "/projects/web/kluniversity.jpg",
     description:
-      "The university website built with Next.js, presenting academic programs, admissions information, and institutional content.",
+      "Frontend pages and responsive UI improvements for the Next.js university website, presenting academic programs, admissions information, and institutional content.",
     contributions: [
       "Developed frontend pages and responsive UI improvements for the Next.js university website, presenting academic programs, admissions information, and institutional content across devices",
     ],
@@ -59,7 +87,7 @@ export const projects: Project[] = [
     image: "/projects/web/rewardsplus.jpg",
     imageFit: "contain",
     description:
-      "RewardsPlus mobile app listed on Google Play, supporting the company's digital customer and rewards experience.",
+      "Frontend development and maintenance of the RewardsPlus Android app, published on Google Play, supporting the company's digital customer and rewards experience.",
     contributions: [
       "Contributed to frontend development and maintenance of the RewardsPlus Android app, published on Google Play, supporting the company's digital customer and rewards experience",
     ],
@@ -116,7 +144,7 @@ export default function ProjectsSection() {
           <RevealOnScroll>
             <h2 className="section-heading mx-auto">Featured Projects</h2>
             <p className="text-zinc-400 max-w-2xl mx-auto">
-              Shopify storefronts, web platforms, and mobile apps I have built and contributed to.
+              Mobile apps, web platforms, and Shopify storefronts I have built and contributed to.
             </p>
           </RevealOnScroll>
         </div>

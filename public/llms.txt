@@ -1,7 +1,7 @@
-# Saurav Singh - Web & Mobile Developer
-> Portfolio of Saurav Singh, a web & mobile developer specializing in React, Next.js, TypeScript, Shopify, and React Native.
+# Saurav Singh - Frontend Software Engineer
+> Portfolio of Saurav Singh, a frontend software engineer specializing in React, Next.js, TypeScript, React Native/Expo, and Shopify. Currently Frontend Engineer at Gully Fame India (gullyfame.com).
 
 - [Home](https://sauravcodes.vercel.app/): Portfolio, projects, and contact information
-- [Work](https://sauravcodes.vercel.app/work): Shopify storefronts, web platforms, and mobile app projects
+- [Work](https://sauravcodes.vercel.app/work): Gully Fame Android & iOS app and website, Shopify storefronts, web platforms, and mobile apps
 - [About](https://sauravcodes.vercel.app/about): Background, skills, experience, and education
 - [Connect](https://sauravcodes.vercel.app/connect): Email, WhatsApp, LinkedIn, GitHub, and Instagram
