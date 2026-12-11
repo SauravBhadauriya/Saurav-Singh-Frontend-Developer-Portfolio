@@ -1,5 +1,5 @@
 # Saurav Singh - Frontend Software Engineer
-> Portfolio of Saurav Singh, a frontend software engineer specializing in React, Next.js, TypeScript, React Native/Expo, and Shopify. Currently Frontend Engineer at Gully Fame India (gullyfame.com).
+> Portfolio of Saurav Singh, a frontend software engineer specializing in React, Next.js, TypeScript, React Native/Expo, and Shopify. Currently founder of nyxStack Innovation (nyxstack.com); previously frontend developer at Appziaa Softlabs (2023–2026).
 
 - [Home](https://sauravcodes.vercel.app/): Portfolio, projects, and contact information
 - [Work](https://sauravcodes.vercel.app/work): Gully Fame Android & iOS app and website, Shopify storefronts, web platforms, and mobile apps

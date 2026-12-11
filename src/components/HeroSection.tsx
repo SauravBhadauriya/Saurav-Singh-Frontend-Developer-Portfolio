@@ -14,7 +14,7 @@ export default function HeroSection() {
         </>
       }
       subtitle="Frontend Software Engineer | React, Next.js, TypeScript | React Native, Expo & Shopify"
-      description="I'm a frontend software engineer with 3+ years of experience building web and mobile products with React, Next.js, React Native/Expo, and TypeScript. Currently building the Gully Fame Android & iOS apps, website, and admin panel."
+      description="I'm a frontend software engineer with 3+ years of experience building web and mobile products with React, Next.js, React Native/Expo, and TypeScript. Currently the founder of nyxStack Innovation."
       actions={
         <>
           <HoverButton href="/work" icon={ArrowRight}>
@@ -27,8 +27,8 @@ export default function HeroSection() {
       }
       aside={{
         label: "Currently",
-        title: "Frontend Engineer",
-        detail: "Gully Fame India · Remote",
+        title: "Founder",
+        detail: "nyxStack Innovation · On-site",
         location: "Bareilly, India",
       }}
     />

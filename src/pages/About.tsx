@@ -19,6 +19,25 @@ const stats = [
   { value: "12+", label: "reusable, responsive UI components" },
 ];
 
+const story = [
+  {
+    title: "Who I am",
+    body: "I'm Saurav Singh, a frontend software engineer and the founder of nyxStack Innovation. I help startups, businesses, and founders turn ideas into fast, reliable websites and mobile apps with React, Next.js, React Native/Expo, TypeScript, and Shopify: products that look sharp, load quickly, and are easy to grow.",
+  },
+  {
+    title: "My story",
+    body: "I started in October 2023 as a frontend developer intern at Appziaa Softlabs in Delhi and stayed on full-time for two and a half years, building React and Next.js interfaces, a React Native app, and 14+ Shopify storefronts for fashion and D2C brands. In April 2026 I brought that experience home to Bareilly and founded nyxStack Innovation.",
+  },
+  {
+    title: "Approach",
+    body: "Good software starts before the first line of code. I begin by understanding the business, the people who will use the product, and the problem it has to solve. Then I build in small, tested steps, with reusable components, clean state management, and close attention to performance and SEO.",
+  },
+  {
+    title: "Philosophy",
+    body: "I don't build for the demo. I would rather ship something simple that is fast, accessible, and easy to maintain than something flashy that breaks next month. The goal is work that still holds up, and still loads quickly, years after launch.",
+  },
+];
+
 const reveal = {
   initial: { opacity: 0, y: 30 },
   whileInView: { opacity: 1, y: 0 },
@@ -41,9 +60,9 @@ export default function About() {
       <Navbar />
       <HeroBanner
         title="About Me"
-        subtitle="Every project has a story"
-        description="Frontend software engineer with 3+ years building web and mobile products with React, Next.js, React Native/Expo, TypeScript and Shopify."
-        aside={{ label: "Currently", title: "Frontend Engineer", detail: "Gully Fame India · Remote", location: "Bareilly, India" }}
+        subtitle="Every project has a story. Here's mine."
+        description="Built on curiosity: a frontend engineer and founder with 3+ years turning ideas into fast, reliable web and mobile products with React, Next.js, React Native/Expo, TypeScript and Shopify."
+        aside={{ label: "Currently", title: "Founder", detail: "nyxStack Innovation · On-site", location: "Bareilly, India" }}
         actions={
           <>
             <HoverButton href={WHATSAPP_URL} external icon={ArrowRight}>
@@ -76,48 +95,46 @@ export default function About() {
           <motion.div {...reveal} className="mb-[var(--space-6)] max-w-2xl">
             <h2 className={sectionTitle}>Frontend Software Engineer</h2>
             <p className="mt-4 text-zinc-400">
-              Focused on performance, SEO, and clean, maintainable code across web and mobile.
+              The story behind the code: where I started, how I work, and what I care about.
             </p>
           </motion.div>
 
-          <div className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] lg:grid-cols-12">
-            <motion.div
-              {...reveal}
-              className="space-y-5 rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-[var(--space-4)] md:p-[var(--space-5)] text-base leading-relaxed text-zinc-300 lg:col-span-7 lg:p-10 lg:text-lg"
-            >
-              <p>
-                I am a frontend-focused software engineer with 3+ years of experience building web and mobile
-                products with React, Next.js, React Native/Expo, and TypeScript.
-              </p>
-              <p>
-                I'm currently a Frontend Engineer at Gully Fame India, building its weekly talent-battle Android and
-                iOS apps, Next.js 16 website, and admin panel, including a full-screen video feed, an in-app video
-                editor, real-time chat, live leaderboards, and KYC, wallet, and withdrawal flows. Previously I led web
-                and mobile development at Appziaa Softlabs, delivering 14+ Shopify storefronts for fashion and D2C brands.
-              </p>
-              <p>
-                I&apos;m a strong problem-solver and team player with a track record of shipping reliable,
-                well-tested features, and I care about web performance, SEO, and clean, maintainable code.
-              </p>
-            </motion.div>
-
-            <motion.div {...reveal} className="rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-[var(--space-4)] md:p-[var(--space-5)] lg:col-span-5 lg:p-10">
-              <h3 className="mb-8 text-xl font-semibold tracking-tight text-white md:text-2xl">Personal Details</h3>
-              <div className="space-y-6">
-                {details.map((item) => (
-                  <div key={item.label} className="flex items-start gap-4">
-                    <div className="rounded-full border border-zinc-800 bg-zinc-950 p-3">
-                      <item.icon className="h-5 w-5 text-cyan-400" />
-                    </div>
-                    <div>
-                      <h4 className="font-medium text-white">{item.label}</h4>
-                      <p className="text-zinc-400">{item.value}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </motion.div>
+          <div className="grid gap-[var(--space-4)] md:grid-cols-2 md:gap-[var(--space-5)]">
+            {story.map((item, index) => (
+              <motion.article
+                key={item.title}
+                {...reveal}
+                className="flex flex-col rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-[var(--space-4)] transition-colors duration-500 hover:border-zinc-600 md:p-[var(--space-5)] lg:p-8"
+              >
+                <div className="flex items-center gap-3">
+                  <span className="text-sm font-medium tabular-nums text-zinc-500">0{index + 1}</span>
+                  <span className="h-px flex-1 bg-zinc-800" aria-hidden="true" />
+                </div>
+                <h3 className="mt-5 text-xl font-semibold tracking-tight text-white md:text-2xl">{item.title}</h3>
+                <p className="mt-3 text-base leading-relaxed text-zinc-400">{item.body}</p>
+              </motion.article>
+            ))}
           </div>
+
+          <motion.div
+            {...reveal}
+            className="mt-[var(--space-4)] rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-[var(--space-4)] md:mt-[var(--space-5)] md:p-[var(--space-5)] lg:p-8"
+          >
+            <h3 className="text-sm font-semibold uppercase tracking-widest text-cyan-400">Personal Details</h3>
+            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {details.map((item) => (
+                <div key={item.label} className="flex items-start gap-4">
+                  <div className="shrink-0 rounded-full border border-zinc-800 bg-zinc-950 p-3">
+                    <item.icon className="h-5 w-5 text-cyan-400" />
+                  </div>
+                  <div>
+                    <h4 className="font-medium text-white">{item.label}</h4>
+                    <p className="mt-1 whitespace-pre-line text-sm leading-relaxed text-zinc-400">{item.value}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </motion.div>
         </div>
       </section>
 
@@ -190,14 +207,16 @@ export default function About() {
                     <span className="w-fit rounded-full border border-cyan-400/40 px-3 py-1 text-xs text-cyan-400">
                       {exp.period}
                     </span>
-                    <a
-                      href={exp.website.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-sm text-zinc-400 transition-colors hover:text-white"
-                    >
-                      {exp.website.label} <ExternalLink className="h-3.5 w-3.5" />
-                    </a>
+                    {exp.website && (
+                      <a
+                        href={exp.website.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-sm text-zinc-400 transition-colors hover:text-white"
+                      >
+                        {exp.website.label} <ExternalLink className="h-3.5 w-3.5" />
+                      </a>
+                    )}
                   </div>
                 </div>
 
@@ -262,11 +281,12 @@ export default function About() {
             className="grid gap-[var(--space-4)] md:gap-[var(--space-5)] rounded-2xl border border-zinc-800/80 bg-zinc-900/60 p-8 md:grid-cols-2 md:p-12"
           >
             <div>
-              <p className="mt-3 text-2xl font-semibold tracking-tight text-white">Frontend Engineer</p>
-              <p className="mt-1 text-zinc-400">Gully Fame India · Remote</p>
+              <p className="text-sm font-semibold uppercase tracking-widest text-cyan-400">Currently</p>
+              <p className="mt-3 text-2xl font-semibold tracking-tight text-white">Founder</p>
+              <p className="mt-1 text-zinc-400">nyxStack Innovation · Bareilly · On-site</p>
             </div>
             <div className="flex flex-wrap items-start gap-2 md:justify-end">
-              {["Constant learner", "Tech enthusiast", "Continuous builder"].map((trait) => (
+              {["Constant learner", "Tech enthusiast", "Building nyxStack", "Shipping to production"].map((trait) => (
                 <span
                   key={trait}
                   className="rounded-full border border-zinc-700 px-4 py-2 text-sm text-zinc-200 transition-colors duration-300 hover:border-cyan-400 hover:text-cyan-400"
@@ -291,7 +311,7 @@ export default function About() {
               key={copy}
               className="px-8 text-4xl font-bold italic uppercase tracking-tight text-zinc-900 md:text-6xl"
             >
-              Clean code, fast interfaces, shipped to production. <Code className="mx-6 inline h-6 w-6 text-zinc-400" aria-hidden="true" />
+              Your idea deserves software that works. <Code className="mx-6 inline h-6 w-6 text-zinc-400" aria-hidden="true" />
             </p>
           ))}
         </motion.div>

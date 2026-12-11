@@ -12,7 +12,7 @@ import { ExperienceCard, experiences } from "@/components/ExperienceSection";
 
 const aboutHighlights = [
   { title: "3+ years", body: "Building web and mobile products, from Shopify storefronts to cross-platform React Native apps." },
-  { title: "Current role", body: "Frontend Engineer at Gully Fame India, building its Android & iOS apps, Next.js 16 website and admin panel." },
+  { title: "Current role", body: "Founder of nyxStack Innovation (since Apr 2026), after 2.5 years as a frontend developer at Appziaa Softlabs." },
   { title: "Core stack", body: "React, Next.js, TypeScript, React Native, Expo, Redux, Tailwind CSS and Shopify (Liquid)." },
 ];
 

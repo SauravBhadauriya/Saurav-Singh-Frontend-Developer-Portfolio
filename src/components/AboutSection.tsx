@@ -3,9 +3,9 @@ import { RevealOnScroll, SlideInFromLeft, SlideInFromRight } from "./RevealAnima
 import { motion } from "framer-motion";
 
 export const details = [
-  { icon: MapPin, label: "Location", value: "Bareilly, Uttar Pradesh - 243503" },
+  { icon: MapPin, label: "Location", value: "Bareilly - 243503\nUttar Pradesh" },
   { icon: Calendar, label: "Experience", value: "3+ Years" },
-  { icon: Briefcase, label: "Current Role", value: "Frontend Engineer, Gully Fame India" },
+  { icon: Briefcase, label: "Current Role", value: "Founder\nnyxStack Innovation" },
   { icon: Code, label: "Main Tech Stack", value: "React.js, Next.js, TypeScript, React Native, Expo, Shopify" },
 ];
 
@@ -42,10 +42,10 @@ export default function AboutSection() {
                   transition={{ delay: 0.6, duration: 0.5 }}
                   viewport={{ once: true }}
                 >
-                  I'm currently a Frontend Engineer at Gully Fame India, building its weekly talent-battle Android and
-                iOS apps, Next.js 16 website, and admin panel, including a full-screen video feed, an in-app video
-                editor, real-time chat, live leaderboards, and KYC, wallet, and withdrawal flows. Previously I led web
-                and mobile development at Appziaa Softlabs, delivering 14+ Shopify storefronts for fashion and D2C brands.
+                  I'm currently the founder of nyxStack Innovation, a start-up venture based in Bareilly. Before that I
+                spent two and a half years at Appziaa Softlabs in Delhi, first as a frontend developer intern and then
+                as a full-time frontend developer, leading web and mobile work and delivering 14+ Shopify storefronts for
+                fashion and D2C brands.
                 </motion.p>
                 <motion.p
                   initial={{ opacity: 0 }}
@@ -79,7 +79,7 @@ export default function AboutSection() {
                     </div>
                     <div>
                       <h4 className="font-medium text-white">{item.label}</h4>
-                      <p className="text-zinc-400">{item.value}</p>
+                      <p className="whitespace-pre-line text-zinc-400">{item.value}</p>
                     </div>
                   </motion.div>
                 ))}
