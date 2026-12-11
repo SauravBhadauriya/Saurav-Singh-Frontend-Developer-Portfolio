@@ -3,7 +3,7 @@ import { RevealOnScroll, SlideInFromLeft, SlideInFromRight } from "./RevealAnima
 import { motion } from "framer-motion";
 
 export const details = [
-  { icon: MapPin, label: "Location", value: "Bareilly - 243503\nUttar Pradesh" },
+  { icon: MapPin, label: "Location", value: "New Delhi, Delhi\nIndia" },
   { icon: Calendar, label: "Experience", value: "3+ Years" },
   { icon: Briefcase, label: "Current Role", value: "Founder\nnyxStack Innovation" },
   { icon: Code, label: "Main Tech Stack", value: "React.js, Next.js, TypeScript, React Native, Expo, Shopify" },

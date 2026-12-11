@@ -21,7 +21,7 @@ export default function Connect() {
         title="Let's Connect"
         subtitle="Down for a coffee?"
         description="Open to full-time roles and freelance work. The fastest way to reach me is email."
-        aside={{ label: "Availability", title: "Open to hire", detail: "Full-time & freelance", location: "Bareilly, India" }}
+        aside={{ label: "Availability", title: "Open to hire", detail: "Full-time & freelance", location: "New Delhi, India" }}
         actions={
           <>
             <HoverButton href={WHATSAPP_URL} external icon={ArrowRight}>
@@ -46,7 +46,7 @@ export default function Connect() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            Currently based in Bareilly, India
+            Currently based in New Delhi, India
           </motion.p>
         </div>
       </section>

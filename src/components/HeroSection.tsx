@@ -28,8 +28,8 @@ export default function HeroSection() {
       aside={{
         label: "Currently",
         title: "Founder",
-        detail: "nyxStack Innovation · On-site",
-        location: "Bareilly, India",
+        detail: "nyxStack Innovation · Hybrid",
+        location: "New Delhi, India",
       }}
     />
   );

@@ -102,7 +102,7 @@ export default function Work() {
         title="Selected Work"
         subtitle="Passionate about clean code & scale"
         description="Android & iOS apps, Next.js websites and 14+ Shopify storefronts I have built and contributed to."
-        aside={{ label: "Latest", title: "Gully Fame App & Website", detail: "React Native, Expo & Next.js 16", location: "Bareilly, India" }}
+        aside={{ label: "Latest", title: "Gully Fame App & Website", detail: "React Native, Expo & Next.js 16", location: "New Delhi, India" }}
         actions={
           <>
             <HoverButton href={WHATSAPP_URL} external icon={ArrowRight}>

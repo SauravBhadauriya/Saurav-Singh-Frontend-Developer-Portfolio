@@ -26,7 +26,7 @@ const story = [
   },
   {
     title: "My story",
-    body: "I started in October 2023 as a frontend developer intern at Appziaa Softlabs in Delhi and stayed on full-time for two and a half years, building React and Next.js interfaces, a React Native app, and 14+ Shopify storefronts for fashion and D2C brands. In April 2026 I brought that experience home to Bareilly and founded nyxStack Innovation.",
+    body: "I started in October 2023 as a frontend developer intern at Appziaa Softlabs in Delhi and stayed on full-time for two and a half years, building React and Next.js interfaces, a React Native app, and 14+ Shopify storefronts for fashion and D2C brands. In April 2026 I founded nyxStack Innovation, a start-up venture based in Bareilly, Uttar Pradesh.",
   },
   {
     title: "Approach",
@@ -62,7 +62,7 @@ export default function About() {
         title="About Me"
         subtitle="Every project has a story. Here's mine."
         description="Built on curiosity: a frontend engineer and founder with 3+ years turning ideas into fast, reliable web and mobile products with React, Next.js, React Native/Expo, TypeScript and Shopify."
-        aside={{ label: "Currently", title: "Founder", detail: "nyxStack Innovation · On-site", location: "Bareilly, India" }}
+        aside={{ label: "Currently", title: "Founder", detail: "nyxStack Innovation · Hybrid", location: "New Delhi, India" }}
         actions={
           <>
             <HoverButton href={WHATSAPP_URL} external icon={ArrowRight}>
@@ -283,7 +283,7 @@ export default function About() {
             <div>
               <p className="text-sm font-semibold uppercase tracking-widest text-cyan-400">Currently</p>
               <p className="mt-3 text-2xl font-semibold tracking-tight text-white">Founder</p>
-              <p className="mt-1 text-zinc-400">nyxStack Innovation · Bareilly · On-site</p>
+              <p className="mt-1 text-zinc-400">nyxStack Innovation · Bareilly · Hybrid</p>
             </div>
             <div className="flex flex-wrap items-start gap-2 md:justify-end">
               {["Constant learner", "Tech enthusiast", "Building nyxStack", "Shipping to production"].map((trait) => (

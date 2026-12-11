@@ -7,7 +7,7 @@ export const experiences = [
     role: "Founder",
     company: "nyxStack Innovation",
     location: "Bareilly, Uttar Pradesh, India",
-    workMode: "On-site",
+    workMode: "Hybrid",
     period: "Apr 2026 – Present",
     website: { label: "nyxstack.com", href: "https://nyxstack.com/" } as { label: string; href: string } | null,
     note: "Self-employed · Start-up venture building web and mobile products for clients.",
